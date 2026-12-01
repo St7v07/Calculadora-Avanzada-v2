@@ -42,7 +42,7 @@ suite-logica/
 Los módulos ES6 no funcionan abriendo el archivo con doble clic (`file://`), se necesita un servidor local:
 
 ```bash
-git clone https://github.com/Pabloquiroga255/suite-logica.git
+git clone https://github.com/St7v07/suite-matematica-web.git
 cd suite-logica
 python -m http.server 8000
 ```

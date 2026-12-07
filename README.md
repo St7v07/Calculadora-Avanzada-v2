@@ -1,8 +1,8 @@
 # Suite Matemática y Algorítmica (Proyecto Integrador)
 
-[![pages-build-deployment](https://st7v07.github.io/Calculadora-Avanzada-v2/)](https://github.com/St7v07/Calculadora-Avanzada-v2)
 
-🌐 **Demo en vivo:** https://St7v07.github.io/suite-matematica-web/
+
+🌐 **Demo en vivo:** (https://st7v07.github.io/Calculadora-Avanzada-v2/)
 
 Aplicación web interactiva que reúne retos de lógica (BairesDev), un solucionador de ecuaciones cuadráticas con gráfica, un detector de secuencias y una suite de pruebas unitarias en el navegador.
 
